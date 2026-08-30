@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+mlruns/
+mlartifacts/
+models/*.pkl
+!models/.gitkeep
+/data/train.csv
