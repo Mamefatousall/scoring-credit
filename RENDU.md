@@ -7,7 +7,7 @@ Projet structuré (`src/`, `data/`, `tests/`, `notebooks/`), versionné, avec un
 
 ## 2. Données versionnées
 `data/train.csv` versionné avec DVC (fichier `data/train.csv.dvc` commité dans Git).
-![Git log2](<Screenshot 2026-08-30 153549.png>)
+![Git log2](image.png)
 
 ## 3. Run MLflow
 Run enregistré avec paramètre (`modele`), métrique (`precision`) et modèle (`sklearn` model).
